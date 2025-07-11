@@ -1,0 +1,37 @@
+{
+  "body": "{\n\t\"title\": \"Create a manual\",\n\t\"description\": \"Create a manual of how to create a lambda using serverless and clean architecture\"\n}",
+  "cookies": [],
+  "headers": {
+    "host": "localhost:3000",
+    "content-type": "application/json",
+    "user-agent": "insomnia/11.2.0",
+    "accept": "*/*",
+    "content-length": "132"
+  },
+  "isBase64Encoded": false,
+  "pathParameters": null,
+  "queryStringParameters": null,
+  "rawPath": "/task",
+  "rawQueryString": "",
+  "requestContext": {
+    "accountId": "offlineContext_accountId",
+    "apiId": "offlineContext_apiId",
+    "domainName": "offlineContext_domainName",
+    "domainPrefix": "offlineContext_domainPrefix",
+    "http": {
+      "method": "POST",
+      "path": "/task",
+      "protocol": "HTTP/1.1",
+      "sourceIp": "::1",
+      "userAgent": "insomnia/11.2.0"
+    },
+    "requestId": "offlineContext_resourceId",
+    "routeKey": "POST /task",
+    "stage": "$default",
+    "time": "30/Jun/2025:19:18:46 -0600",
+    "timeEpoch": 1751332726873
+  },
+  "routeKey": "POST /task",
+  "stageVariables": null,
+  "version": "2.0"
+}

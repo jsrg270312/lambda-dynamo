@@ -1,0 +1,22 @@
+{
+  "scripts": {
+    "dev": "nodemon --watch src --exec npm run sls:offline",
+    "dev:reload": "nodemon --watch src --exec npm run sls:offline:reload",
+    "sls:offline": "npx sls offline start",
+    "sls:offline:reload": "npx sls offline start --reloadHandler",
+    "format" : "prettier --write 'src/**/*.js'"
+  },
+  "type": "module",
+  "devDependencies": {
+    "nodemon": "^3.1.10",
+    "prettier": "^3.6.2",
+    "serverless-dynamodb": "^0.2.56",
+    "serverless-offline": "^14.4.0",
+    "serverless-offline-watcher": "^1.1.0"
+  },
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.826.0",
+    "@aws-sdk/lib-dynamodb": "^3.840.0",
+    "uuid": "^11.1.0"
+  }
+}

@@ -1,0 +1,78 @@
+service: task-api
+
+provider:
+  name: aws
+  runtime: nodejs20.x
+  memorySize: 512
+  stage: dev
+  environment:
+    NODE_ENV: ${env:NODE_ENV}
+    REGION: ${env:REGION}
+    DYNAMO_TABLE_NAME: ${env:DYNAMO_TABLE_NAME}
+    DYNAMO_HOST: ${env:DYNAMO_HOST}
+    DYNAMO_PORT: ${env:DYNAMO_PORT}
+    DYNAMO_ACCESS_KEY: ${env:DYNAMO_ACCESS_KEY}
+    DYNAMO_SECRET_ACCESS_KEY: ${env:DYNAMO_SECRET_ACCESS_KEY}
+
+functions:
+  getTask:
+    handler: src/interface/getTask/handler.getTask
+    events:
+      - httpApi:
+          path: /task/{id}
+          method: get
+  getAllTasks:
+    handler: src/interface/getAllTasks/handler.getAllTasks
+    events:
+      - httpApi:
+          path: /task
+          method: get
+  createTask:
+    handler: src/interface/createTask/handler.createTask
+    events:
+      - httpApi:
+          path: /task
+          method: post
+  deleteTask:
+    handler: src/interface/deleteTask/handler.deleteTask
+    events:
+      - httpApi:
+          path: /task/{id}
+          method: delete
+  updateTask:
+    handler: src/interface/updateTask/handler.updateTask
+    events:
+      - httpApi:
+          path: /task/{id}
+          method: put
+
+resources:
+  Resources:
+    taskTable:
+      Type: AWS::DynamoDB::Table
+      Properties:
+        TableName: ${env:DYNAMO_TABLE_NAME}
+        AttributeDefinitions:
+          - AttributeName: id
+            AttributeType: S
+        KeySchema:
+          - AttributeName: id
+            KeyType: HASH
+        BillingMode: PAY_PER_REQUEST
+
+plugins:
+  - serverless-dynamodb
+  - serverless-offline
+
+custom:
+  dynamodb:
+    stages:
+      - dev
+    start:
+      port: ${env:DYNAMO_PORT}
+      host: ${env:DYNAMO_HOST}
+      migrate: true
+      noStart: true
+  serverless-offline:
+    httpPort: 3000
+    lambdaPort: 3002

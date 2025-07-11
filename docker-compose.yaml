@@ -1,0 +1,17 @@
+version: '3'
+
+services:
+  dynamodb-local:
+    container_name: dynamodb-local
+    image: amazon/dynamodb-local
+    ports:
+      - "8000:8000"
+    command: -jar DynamoDBLocal.jar -sharedDb
+    working_dir: /home/dynamodblocal
+    volumes:
+      - dynamodb_data:/home/dynamodblocal
+    environment:
+      - AWS_ACCESS_KEY_ID=${DYNAMO_ACCESS_KEY}
+      - AWS_SECRET_ACCESS_KEY=${DYNAMO_SECRET_ACCESS_KEY}
+volumes:
+  dynamodb_data:

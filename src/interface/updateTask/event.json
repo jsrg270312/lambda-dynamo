@@ -1,0 +1,39 @@
+{
+  "body": "{\n\t\"title\": \"This is my new title\",\n\t\"description\": \"This is my new description\",\n\t\"status\":\"ya merito\"\n}",
+  "cookies": [],
+  "headers": {
+    "host": "localhost:3000",
+    "content-type": "application/json",
+    "user-agent": "insomnia/11.2.0",
+    "accept": "*/*",
+    "content-length": "105"
+  },
+  "isBase64Encoded": false,
+  "pathParameters": {
+    "id": "f688ca09-fbae-4f58-a4e2-df6a5ef94cbe"
+  },
+  "queryStringParameters": null,
+  "rawPath": "/task/f688ca09-fbae-4f58-a4e2-df6a5ef94cbe",
+  "rawQueryString": "",
+  "requestContext": {
+    "accountId": "offlineContext_accountId",
+    "apiId": "offlineContext_apiId",
+    "domainName": "offlineContext_domainName",
+    "domainPrefix": "offlineContext_domainPrefix",
+    "http": {
+      "method": "PUT",
+      "path": "/task/f688ca09-fbae-4f58-a4e2-df6a5ef94cbe",
+      "protocol": "HTTP/1.1",
+      "sourceIp": "::1",
+      "userAgent": "insomnia/11.2.0"
+    },
+    "requestId": "offlineContext_resourceId",
+    "routeKey": "PUT /task/{id}",
+    "stage": "$default",
+    "time": "04/Jul/2025:20:09:12 -0600",
+    "timeEpoch": 1751681352071
+  },
+  "routeKey": "PUT /task/{id}",
+  "stageVariables": null,
+  "version": "2.0"
+}

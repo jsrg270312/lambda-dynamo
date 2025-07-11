@@ -1,0 +1,37 @@
+{
+  "body": null,
+  "cookies": [],
+  "headers": {
+    "host": "localhost:3000",
+    "user-agent": "insomnia/11.2.0",
+    "accept": "*/*"
+  },
+  "isBase64Encoded": false,
+  "pathParameters": {
+    "id": "fba165ad-9177-46f0-9c5f-03b5b1414039"
+  },
+  "queryStringParameters": null,
+  "rawPath": "/task/fba165ad-9177-46f0-9c5f-03b5b1414039",
+  "rawQueryString": "",
+  "requestContext": {
+    "accountId": "offlineContext_accountId",
+    "apiId": "offlineContext_apiId",
+    "domainName": "offlineContext_domainName",
+    "domainPrefix": "offlineContext_domainPrefix",
+    "http": {
+      "method": "DELETE",
+      "path": "/task/fba165ad-9177-46f0-9c5f-03b5b1414039",
+      "protocol": "HTTP/1.1",
+      "sourceIp": "::1",
+      "userAgent": "insomnia/11.2.0"
+    },
+    "requestId": "offlineContext_resourceId",
+    "routeKey": "DELETE /task/{id}",
+    "stage": "$default",
+    "time": "04/Jul/2025:02:58:58 -0600",
+    "timeEpoch": 1751619538585
+  },
+  "routeKey": "DELETE /task/{id}",
+  "stageVariables": null,
+  "version": "2.0"
+}

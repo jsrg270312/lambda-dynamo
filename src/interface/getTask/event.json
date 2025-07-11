@@ -1,0 +1,39 @@
+{
+  "body": null,
+  "cookies": [],
+  "headers": {
+    "host": "localhost:3000",
+    "user-agent": "insomnia/11.2.0",
+    "accept": "*/*"
+  },
+  "isBase64Encoded": false,
+  "pathParameters": {
+    "id": "23"
+  },
+  "queryStringParameters": {
+    "title": "do it"
+  },
+  "rawPath": "/task/23",
+  "rawQueryString": "title=do+it",
+  "requestContext": {
+    "accountId": "offlineContext_accountId",
+    "apiId": "offlineContext_apiId",
+    "domainName": "offlineContext_domainName",
+    "domainPrefix": "offlineContext_domainPrefix",
+    "http": {
+      "method": "GET",
+      "path": "/task/23",
+      "protocol": "HTTP/1.1",
+      "sourceIp": "::1",
+      "userAgent": "insomnia/11.2.0"
+    },
+    "requestId": "offlineContext_resourceId",
+    "routeKey": "GET /task/{id}",
+    "stage": "$default",
+    "time": "01/Jul/2025:03:09:52 -0600",
+    "timeEpoch": 1751360992022
+  },
+  "routeKey": "GET /task/{id}",
+  "stageVariables": null,
+  "version": "2.0"
+}
