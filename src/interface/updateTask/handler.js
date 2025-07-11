@@ -1,4 +1,4 @@
-import container from '../../config/container.js';
+import container from '../../shared/container.js';
 import { mapAppErrorToResponse } from '../../shared/errors/mapError.js';
 const usecase = container.UpdateTaskUseCase();
 

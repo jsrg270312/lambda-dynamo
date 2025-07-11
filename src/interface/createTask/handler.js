@@ -1,4 +1,4 @@
-import container from '../../config/container.js';
+import container from '../../shared/container.js';
 const useCase = container.createTaskUseCase();
 
 export const createTask = async event => {
